@@ -7,7 +7,7 @@ body {
 }
 
 h1 {
-    font-size: 60px;
+    font-size: 40px;
     text-align: center;
 }
 
@@ -21,4 +21,10 @@ p {
 
 button{
     font-size: 40px;
+}
+
+.banner{
+    position: relative;
+    display: block;
+    width: 100%;
 }

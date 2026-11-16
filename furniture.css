@@ -36,6 +36,7 @@ button{
     display: block;
     margin-inline: auto;
     width: 75%;
+    box-shadow: 0px 0px 50px 0px rgba(0, 0, 0, 0.5);
 }
 
 .banneroverlaytext {
@@ -52,4 +53,29 @@ button{
 .categories {
     text-align: center;
     font-size: 20px;
+}
+
+.categories-buttons{
+    display: inline-flex;
+    gap: 10px;
+    margin-inline: auto;
+    width: 75%;
+    align-items: center;
+    justify-content: center;
+}
+
+#categories-button-image {
+    width: 100%;
+    box-shadow: 0px 0px 50px 0px rgba(0, 0, 0, 0.5);
+}
+
+.categories-button-text {
+    display: block;
+    position: relative;
+    font-size: 30px;
+    font-weight: bold;
+    transform: translate(0, -125%);
+    text-align: center;
+    color: white;
+    text-decoration: none;
 }

@@ -15,11 +15,9 @@ h1 {
 }
 
 p {
-    font-size: 30px;
+    font-size: 25px;
     text-align: center;
-    padding-left: 250px;
-    padding-right: 250px;
-    color: red;
+    color: white;
 }
 
 button{
@@ -84,4 +82,25 @@ button{
     position: relative;
     text-align: center;
     font-size: 20px;
+}
+
+.selling {
+    margin-inline: auto;
+    display: flex;
+    width: 75%;
+    background-color: hsla(0, 0%, 0%, 0.5);
+    box-shadow: 0px 0px 50px 0px rgba(0, 0, 0, 0.5);
+}
+
+#sellingimg {
+    width: 100%;
+}
+
+#sellingimglink {
+    width: 50%;
+}
+
+.sellinginfo {
+    margin-inline: auto;
+    padding-top: 100px;
 }

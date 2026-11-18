@@ -79,3 +79,9 @@ button{
     color: white;
     text-decoration: none;
 }
+
+.bestselling {
+    position: relative;
+    text-align: center;
+    font-size: 20px;
+}

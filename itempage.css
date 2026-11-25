@@ -1,0 +1,29 @@
+.product {
+    position: relative;
+    margin-inline: auto;
+    display: block;
+    width: 75%;
+    padding-top: 50px;
+}
+
+#inline {
+    display: inline-flex;
+}
+
+#price {
+    color: rgb(236, 109, 109);
+    font-size: 40px;
+}
+
+.textprice {
+    text-align: center;
+    margin-inline: auto;
+    display: block;
+    padding-top: 50px;
+    line-height: 10px;
+}
+
+#itemname {
+    line-height: 50px;
+    font-size: 30px;
+}

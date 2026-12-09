@@ -6,13 +6,16 @@ let sql;
 
 const express = require("express");
 const app = express();
-const cors = require("cors");
 
 app.listen(3000, () => {
     console.log("Working.")
 });
 
-app.use(cors());
+app.use(express.static(path.join(__dirname, "..")));
+
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, '../MainPage/main.html'));
+})
 
 //absolute path
 const dbPath = path.join(__dirname, 'furniture.sqlite');

@@ -7,9 +7,9 @@ node_modules/
 .env.*
 
 # Local databases
-*.db
-*.sqlite
-*.sqlite3
+# *.db
+# *.sqlite
+# *.sqlite3
 
 # Logs
 *.log

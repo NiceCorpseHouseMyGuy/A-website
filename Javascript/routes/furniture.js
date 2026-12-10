@@ -1,0 +1,19 @@
+const express = require("express");
+const router = express.Router();
+const db = require("../database")
+
+module.exports = router;
+
+router.get("/", (req, res) => {
+        db.all(
+        "SELECT * FROM furniture",
+        (err, row) => {
+            if (err) {
+                console.error(err);
+                return;
+            }
+
+            res.json(row);
+            console.log(row.material)
+    });
+});

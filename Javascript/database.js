@@ -17,16 +17,22 @@ module.exports = db;
 
 //create table
 
-// sql = 'CREATE TABLE furniture(id INTEGER PRIMARY KEY, name, category, price, material, sellinglevel)';
+// sql = 'CREATE TABLE furniture(id INTEGER PRIMARY KEY, name, category, price, material, image, sellinglevel)';
 // db.run(sql);
 
 //drop table
 // db.run("DROP TABLE furniture");
 
 //insert data into table
-// sql = 'INSERT INTO furniture(name, category, price, material, sellinglevel) VALUES (?,?,?,?,?)';
+// sql = 'INSERT INTO furniture(name, category, price, material, image, sellinglevel) VALUES (?,?,?,?,?,?)';
 // db.run(sql, 
-//     ["Upside Down Couch", "Couches", "5,000,000", "Polyester", "1"],
+//     ["Upside Down Couch", "Couches", "5,000,000", "Polyester", "../Placeholders/Lounging_Sofa_3_Seater_Winter_Sky_2-46snhJrs3KDrK23iB7Urpp.webp", "1"],
+//     (err) => {
+//         if (err) return console.error(err.message)
+//     }
+// );
+// db.run(sql, 
+//     ["Double Chair", "Chairs", "2,000,000", "Sunflower Seeds", "../Placeholders/Lounging_Sofa_3_Seater_Winter_Sky_2-46snhJrs3KDrK23iB7Urpp.webp", "2"],
 //     (err) => {
 //         if (err) return console.error(err.message)
 //     }
@@ -40,7 +46,7 @@ module.exports = db;
 
 //delete data
 // sql = 'DELETE FROM furniture WHERE id =?';
-// db.run(sql, [1], (err) => {
+// db.run(sql, [3], (err) => {
 //     if (err) return console.error(err.message)
 // })
 
@@ -53,20 +59,4 @@ module.exports = db;
 //     const jsonData = JSON.stringify(rows, null, 2);
 
 //     console.log(jsonData)
-// });
-
-//query data 2
-// app.get("/furniture", (req, res) => {
-//     db.get(
-//     "SELECT * FROM furniture WHERE id = 1",
-//     (err, row) => {
-//         if (err) {
-//             console.error(err);
-//             return;
-//         }
-
-//         res.json(row);
-//         console.log(row.material)
-//     }
-// );
 // });

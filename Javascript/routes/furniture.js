@@ -14,6 +14,31 @@ router.get("/", (req, res) => {
             }
 
             res.json(row);
-            console.log(row.material)
+            //console.log(row.material)
+    });
+});
+
+router.get("/:id", (req, res) => {
+        db.run(
+        'UPDATE furniture SET sellinglevel = sellinglevel + 1 WHERE id =?',
+        [req.params.id],
+        (err, row) => {
+            if (err) {
+                console.error(err);
+                return;
+            }
+        });
+
+        db.get(
+        "SELECT * FROM furniture WHERE id = ?",
+        [req.params.id],
+        (err, row) => {
+            if (err) {
+                console.error(err);
+                return;
+            }
+
+            res.json(row);
+            //console.log(row.material)
     });
 });

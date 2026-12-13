@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", async () =>{
             img.id = "furniture-link-img"
             link.appendChild(img);
 
-            console.log(furniture.category);
+            // console.log(furniture.category);
 
             const text = document.createElement("button-text");
 
@@ -60,14 +60,23 @@ document.addEventListener("DOMContentLoaded", async () =>{
 
     console.log(highestnumber, secondhighestnumber);
 
-    // function setMostViewed(highest_number) {
-    //     data.filter(data => parseInt(data.sellinglevel)?.includes(highest_number))
-    //     .forEach(furniture => {
-    //         console.log(furniture)
-    //     });
-    // };
+    data.filter(data => data.sellinglevel == (highestnumber))
+    .forEach(furniture => {
+        console.log(furniture.name);
 
-    // setMostViewed(highestnumber);
+        sellingname.textContent = furniture.name;
+        sellingprice.textContent = "$" + furniture.price + " an ounce";
+        sellingimg.src = furniture.image;
+        
+    });
 
-    // sellingname.textContent = furniture.sellingname
+    data.filter(data => data.sellinglevel == (secondhighestnumber))
+    .forEach(furniture => {
+        console.log(furniture.name);
+
+        sellingname2.textContent = furniture.name;
+        sellingprice2.textContent = "$" + furniture.price + " an ounce";
+        sellingimg2.src = furniture.image;
+    });
+
 });

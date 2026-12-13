@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", async () =>{
 
             category_select = button.textContent.trim()
 
-            setFurnitureLinks(category_select, data)  
+            setFurnitureLinks(category_select, sortedFurniture)  
         });
     });
 

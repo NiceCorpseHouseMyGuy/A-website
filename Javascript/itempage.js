@@ -4,8 +4,6 @@ document.addEventListener("DOMContentLoaded", async () =>{
     const response = await fetch("/furniture/" + id);
     const furniture = await response.json();
 
-    console.log(furniture)
-
     document.getElementById("itemname").textContent = furniture.name;
     document.getElementById("price").textContent = "$" + furniture.price;
     document.getElementById("material").textContent = "Material: " + furniture.material;

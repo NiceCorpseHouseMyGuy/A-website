@@ -5,7 +5,7 @@
 
 body {
     font-family: 'VCR';
-    background-image: url(../Placeholders/Wallpaper2.webp);
+    background-image: url(../Assets/Images/Wallpaper.png);
     background-size: 25%;
     color: rgb(255, 255, 255);
     text-shadow: 0px 0px 25px rgba(0, 0, 0, 0.5);
@@ -19,6 +19,12 @@ h1 {
     padding-bottom: 20px;
     color: rgb(255, 255, 255);
     text-decoration: none;
+}
+
+#logo {
+    width: 25%;
+    display: block;
+    margin-inline: auto;
 }
 
 a:link,

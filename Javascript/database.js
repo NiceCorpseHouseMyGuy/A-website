@@ -26,21 +26,27 @@ module.exports = db;
 //insert data into table
 // sql = 'INSERT INTO furniture(name, category, price, material, image, sellinglevel) VALUES (?,?,?,?,?,?)';
 // db.run(sql, 
-//     ["Upside Down Couch", "Couches", "5,000,000", "Polyester", "../Placeholders/Lounging_Sofa_3_Seater_Winter_Sky_2-46snhJrs3KDrK23iB7Urpp.webp", "1"],
+//     ["Regular Desk", "Tables", "500", "Wood", "../Assets/Images/RegularDesk.png", "1"],
 //     (err) => {
 //         if (err) return console.error(err.message)
 //     }
 // );
 // db.run(sql, 
-//     ["Double Chair", "Chairs", "2,000,000", "Sunflower Seeds", "../Placeholders/Lounging_Sofa_3_Seater_Winter_Sky_2-46snhJrs3KDrK23iB7Urpp.webp", "2"],
+//     ["Upside Down Desk", "Tables", "5,000,000", "Polyester", "../Assets/Images/UpsideDownDesk.png", "1"],
+//     (err) => {
+//         if (err) return console.error(err.message)
+//     }
+// );
+// db.run(sql, 
+//     ["Regular Bed", "Beds", "500,000,000", "Bubble Wrap", "../Assets/Images/RegularBed.png", "1"],
 //     (err) => {
 //         if (err) return console.error(err.message)
 //     }
 // );
 
 //update data
-// sql = 'UPDATE furniture SET name = ? WHERE id =?';
-// db.run(sql, ["Double Couch", 1], (err) => {
+// sql = 'UPDATE furniture SET image = ? WHERE id =?';
+// db.run(sql, ["../Assets/Images/ReversedChair.png", 7], (err) => {
 //     if (err) return console.error(err.message)
 // })
 
